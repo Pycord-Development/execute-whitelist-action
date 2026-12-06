@@ -19,7 +19,7 @@
     "url": "https://github.com/Pycord-Development/execute-whitelist-action"
   },
   "devDependencies": {
-    "@octokit/types": "18.0.0",
+    "@octokit/types": "19.0.0",
     "@types/node": "26.6.11",
     "typescript": "7.0.2"
   },
